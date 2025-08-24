@@ -1,0 +1,24 @@
+```python
+import random
+
+# Generating a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Sorting the list in descending order
+random_list.sort(reverse=True)
+
+# Printing the sorted list
+print(random_list)
+
+# Checking if all numbers in the list are even
+even_numbers = all(num % 2 == 0 for num in random_list)
+
+# Printing the result
+print("All numbers are even:", even_numbers)
+
+# Calculating the sum of the list
+sum_of_numbers = sum(random_list)
+
+# Printing the sum
+print("Sum of numbers in the list:", sum_of_numbers)
+```
